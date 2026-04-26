@@ -1,2 +1,4 @@
 # Crystal-Dash
-This is a simple game where you mine for ores in a 2D environment
+This is a casual game where you go underground and mine for ores.
+
+There are dungeons underground, and look for ones with purple blocks, they are portals to the Nether
